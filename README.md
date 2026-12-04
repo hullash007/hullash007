@@ -1,6 +1,6 @@
 # Hullash Choudhary
 
-MBA from IIM Jammu with prior work in supply chain finance (ICICI Bank) and channel sales analysis (Kent RO Systems). I build AI products using AI-assisted development.
+MBA from IIM Jammu with prior work in supply chain finance (ICICI Bank) and channel sales analysis (Kent RO Systems). I build AI products.
 
 ## Projects
 
